@@ -3,7 +3,7 @@
 #include <string>
 using namespace std;
 
-// Named constants for array sizes (only globals allowed)
+// Named constants for array sizes 
 const int NUM_DESTINATIONS = 4;
 const int NUM_ACTIVITIES = 5;
 
